@@ -1,0 +1,1 @@
+**Monster TECG!** es un juego de cartas de invocación de monstruos, en donde se jugará de modo uno contra uno, donde cada jugador tendrá un deck de cartas que puede invocar para pelear contra otro. El jugador que gana el juego es quien reduzca la vida de su oponente a 0.
