@@ -2,7 +2,7 @@ Bienvenido a la wiki de **P1_Monster_TECG!**
 
 Aquí podrás acceder a las diferentes parte que te llevarán a la documentación del proyecto:
 
-[Descripicón del problema](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Descripci%C3%B3n-del-problema)
+[Descripción del problema](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Descripci%C3%B3n-del-problema)
 
 [Diagrama de Clases](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Diagrama-de-clases)
 
