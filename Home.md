@@ -10,4 +10,6 @@ Aquí podrás acceder a las diferentes parte que te llevarán a la documentació
 
 [Estructuras de datos desarrolladas](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Estructuras-de-datos-desarrollados)
 
+[Algoritmos desarrollados](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Algoritmos-desarrollados)
+
 [Retos enfrentados y sugerencias a futuro](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Retos-enfrentados-y-sugerencias-para-superarlos)
