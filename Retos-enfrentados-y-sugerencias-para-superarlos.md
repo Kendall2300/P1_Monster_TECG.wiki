@@ -11,3 +11,11 @@
 1. Esto sucede no por error del controlador, si no por la mala implementación de un metodo qu es llamado por la misma, la mejor solución es asegurar que todos los metodos funcionan debidamente antes de implementarlos en el controlador.
 1. Esto sucede porque existe un dato mal incluido en los metodos update del código del panel correspondiente.
 1. Reducir las clases puede ser un gran opcion puesto que algunas repiten varios metodos muy similares.
+
+# Lecciones Aprendidas
+1. Siempre se va a fallar más de una vez y las cosas no van a salir como se esperaban.
+1. Si un problema se resuelve 20 más aparecen.
+1. La correcta gestión del tiempo es una de las partes más importantes durante el desarrollo un proyecto.
+1. Consultar la documentación oficial de una clase cuando ocurre un error del cual no se tiene conocimiento.
+1. La piedra angular en el desarrollo de un proyecto es la colaboración por parte de todos los miembros del grupo.
+1. La mejor manera de progresar es no rendirse.
