@@ -8,7 +8,7 @@ Aquí podrás acceder a las diferentes parte que te llevarán a la documentació
 
 [Diagrama de arquitectura](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Diagrama-de-arquitectura)
 
-[Estructuras de datos desarrolladas](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Estructuras-de-datos-desarrollados)
+[Estructuras de datos desarrolladas](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Estructuras-de-datos-desarrolladas)
 
 [Algoritmos desarrollados](https://github.com/Kendall2300/P1_Monster_TECG/wiki/Algoritmos-desarrollados)
 
