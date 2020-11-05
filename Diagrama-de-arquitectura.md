@@ -1,1 +1,1 @@
-![Arquitectura](https://i.pinimg.com/564x/ee/d6/9b/eed69b4ae9f6021b8ce8b32126db1585.jpg)
+![Arquitectura](https://i.pinimg.com/originals/ee/d6/9b/eed69b4ae9f6021b8ce8b32126db1585.png)
