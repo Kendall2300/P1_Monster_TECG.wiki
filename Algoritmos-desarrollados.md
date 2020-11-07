@@ -7,3 +7,5 @@ Para el manejo de las cartas se implementaron clases que controlan tanto el cost
 ### Exceptions
 Para facilitar el control de errores se implementó un paquete de nombre "Exceptions" el cual contiene una serie de excepciones personalizadas, las cuales cada una se encuentra en una clase, y son controladas por una sola clase llamada "UnexpectedFormatException" que se hereda de la clase de Java "Exception".
 
+### Board
+Para el manejo de la creación del tablero se introdujo una clase llamada "Board" la cual se encarga de llamar otras que generan y producen las instancias necesarias para generar un tablero completamente utilizable.
