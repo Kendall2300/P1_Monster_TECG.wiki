@@ -6,3 +6,6 @@ Para la creación historial se implementó una lista doblemente enlazada la cual
 
 ### Singleton
 Para la creación del "Deck" y evitar que exista una instancia doble de esta se utilizó el singleton haciendo el deck de cada usario una instancia unica durante todo el desarrollo del juego.
+
+### Builder
+Para la creación y facilitar el desarrollo se decidio implementar builder que nos permite desarrollar objetos comlejos por medio de la utiización de vario constructores.
